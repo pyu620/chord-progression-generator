@@ -4,7 +4,7 @@ public class Main {
         
         
         char mood = 'x';
-        char genre = 'y';
+    
         System.out.println("What mood do you want for your chord progression");
         System.out.println("Select: bright? / dark");
         
@@ -19,6 +19,8 @@ public class Main {
             mood = 'd';
         }
 
+         char genre = 'y';
+
         System.out.println("What genre is your chord progression for?");
         System.out.println("Select: jazz / pop / rock");
 
@@ -28,8 +30,29 @@ public class Main {
 
         if(inGenre.equals("jazz")){
             genre = 'j';
-              
-        
+        } else if(inGenre.equals("pop")){
+            genre = 'p';
+        } else if(inGenre.equals("rocfk")){
+            genre = 'r';
         }
+    
+        //user's selection
+
+         
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
     } 
 }
