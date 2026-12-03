@@ -1,5 +1,35 @@
+import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
-        System.out.println("Chord Progression Generator");
-        System.out.println("Hello World!");
-    }
+        
+        
+        char mood = 'x';
+        char genre = 'y';
+        System.out.println("What mood do you want for your chord progression");
+        System.out.println("Select: bright? / dark");
+        
+        Scanner moodScanner = new Scanner(System.in);
+        String inMood = moodScanner.nextLine();
+        
+        
+
+        if (inMood.equals("bright")){
+            mood = 'b';
+        } else if(inMood.equals("dark")){
+            mood = 'd';
+        }
+
+        System.out.println("What genre is your chord progression for?");
+        System.out.println("Select: jazz / pop / rock");
+
+    
+        Scanner genreScanner = new Scanner(System.in);
+        String inGenre = genreScanner.nextLine();
+
+        if(inGenre.equals("jazz")){
+            genre = 'j';
+              
+        
+        }
+    } 
+}
