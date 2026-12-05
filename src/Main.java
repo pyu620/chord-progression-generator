@@ -38,8 +38,13 @@ public class Main {
     
         //user's selection
 
-         
+        String [] Cmaj = {"Cmaj", "Dm", "Em", "Fmaj", "G", "Am", "Bdim"};
+        String [] Cmin = {"Cm", "Ddim", "Ebmaj", "Fm", "Gm", "Abmaj", "Bbm"};
+        String [] tension = {"7", "9", "b9", "13"};
 
+        System.out.println(Cmaj[1]);
+
+        
     
     
     
