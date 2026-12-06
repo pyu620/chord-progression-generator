@@ -40,11 +40,38 @@ public class Main {
 
         String [] Cmaj = {"Cmaj", "Dm", "Em", "Fmaj", "G", "Am", "Bdim"};
         String [] Cmin = {"Cm", "Ddim", "Ebmaj", "Fm", "Gm", "Abmaj", "Bbm"};
-        String [] tension = {"7", "9", "b9", "13"};
+        String [] tension = {"", "7", "9", "b9", "13"};
 
-        System.out.println(Cmaj[1]);
+       int chord1 = 0;
+       int chord2 = 1;
+       int chord3 = 2;
+       int chord4 = 3;
+       int tensionNote = 0;
 
-        
+        System.out.println(Cmaj[chord1]+tension[tensionNote] + "-->" + Cmaj[chord2]+tension[tensionNote] + "-->" + Cmaj[chord3]+tension[tensionNote] + "-->" + Cmaj[chord4]+tension[tensionNote]);
+
+        if(mood == 'b'){
+            if (genre == 'j'){
+                tensionNote = 2;
+            } else if(genre == 'p'){
+                tensionNote = 1;
+            } else if(genre == 'r'){
+                tensionNote = 0;
+            }
+            System.out.println(Cmaj[chord1]+tension[tensionNote] + "-->" + Cmaj[chord2]+tension[tensionNote] + "-->" + Cmaj[chord3]+tension[tensionNote] + "-->" + Cmaj[chord4]+tension[tensionNote]);
+
+            }
+        if(mood == 'd'){
+             if (genre == 'j'){
+                tensionNote = 2;
+            } else if(genre == 'p'){
+                tensionNote = 1;
+            } else if(genre == 'r'){
+                tensionNote = 0;
+            }
+            System.out.println(Cmin[chord1]+tension[tensionNote] + "-->" + Cmin[chord2]+tension[tensionNote] + "-->" + Cmin[chord3]+tension[tensionNote] + "-->" + Cmin[chord4]+tension[tensionNote]);
+
+        }
     
     
     
