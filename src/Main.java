@@ -44,32 +44,52 @@ public class Main {
 
        int chord1 = 0;
        int chord2 = 1;
-       int chord3 = 2;
-       int chord4 = 3;
-       int tensionNote = 0;
+       int chord3 = 4;
+       int chord4 = 0;
+       int tension1 = 0;
+       int tension2 = 0;
+       int tension3 = 0;
+       int tension4 = 0;
 
-        System.out.println(Cmaj[chord1]+tension[tensionNote] + "-->" + Cmaj[chord2]+tension[tensionNote] + "-->" + Cmaj[chord3]+tension[tensionNote] + "-->" + Cmaj[chord4]+tension[tensionNote]);
 
         if(mood == 'b'){
             if (genre == 'j'){
-                tensionNote = 2;
+                tension1 = 2;
+                tension2 = 2;
+                tension3 = 4;
+                tension4 = 1;
             } else if(genre == 'p'){
-                tensionNote = 1;
+                tension1 = 1;
+                tension2 = 1;
+                tension3 = 4;
+                tension4 = 0;
             } else if(genre == 'r'){
-                tensionNote = 0;
+                tension1 = 0;
+                tension2 = 0;
+                tension3 = 4;
+                tension4 = 0;
             }
-            System.out.println(Cmaj[chord1]+tension[tensionNote] + "-->" + Cmaj[chord2]+tension[tensionNote] + "-->" + Cmaj[chord3]+tension[tensionNote] + "-->" + Cmaj[chord4]+tension[tensionNote]);
+            System.out.println(Cmaj[chord1]+tension[tension1] + "-->" + Cmaj[chord2]+tension[tension2] + "-->" + Cmaj[chord3]+tension[tension3] + "-->" + Cmaj[chord4]+tension[tension4]);
 
             }
         if(mood == 'd'){
              if (genre == 'j'){
-                tensionNote = 2;
+                tension1 = 2;
+                tension2 = 2;
+                tension3 = 4;
+                tension4 = 1;
             } else if(genre == 'p'){
-                tensionNote = 1;
+                tension1 = 1;
+                tension2 = 1;
+                tension3 = 4;
+                tension4 = 0;
             } else if(genre == 'r'){
-                tensionNote = 0;
+                tension1 = 0;
+                tension2 = 0;
+                tension3 = 4;
+                tension4 = 0;
             }
-            System.out.println(Cmin[chord1]+tension[tensionNote] + "-->" + Cmin[chord2]+tension[tensionNote] + "-->" + Cmin[chord3]+tension[tensionNote] + "-->" + Cmin[chord4]+tension[tensionNote]);
+            System.out.println(Cmin[chord1]+tension[tension1] + "-->" + Cmin[chord2]+tension[tension2] + "-->" + Cmin[chord3]+tension[tension3] + "-->" + Cmin[chord4]+tension[tension4]);
 
         }
     
