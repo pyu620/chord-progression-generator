@@ -32,7 +32,7 @@ public class Main {
             genre = 'j';
         } else if(inGenre.equals("pop")){
             genre = 'p';
-        } else if(inGenre.equals("rocfk")){
+        } else if(inGenre.equals("rock")){
             genre = 'r';
         }
     
@@ -51,7 +51,18 @@ public class Main {
        int tension3 = 0;
        int tension4 = 0;
 
+       int [][] jazzChordp = {
+        {0,1,4,0},
+        {5,1,4,0},
+        {3,4,6,0},
+        {1,4,2,5}
+       };
 
+       int [][] popChorp = {
+        {0,1,4,0},
+        
+
+       };
         if(mood == 'b'){
             if (genre == 'j'){
                 tension1 = 2;
